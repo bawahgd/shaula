@@ -1,0 +1,3 @@
+* text=auto
+*.net binary
+*.cmd text eol=crlf

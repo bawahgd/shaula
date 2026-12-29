@@ -1,0 +1,35 @@
+# Publishes the draft release v1.0 on 1 January 2027 at 00:07 (UTC+7).
+#
+# GitHub can start scheduled runs late or skip one, so there are three more tries.
+# Once the release is public, later runs do nothing.
+# Started by hand (Actions > Run workflow), it only checks that the draft exists.
+name: Publish release
+
+on:
+  schedule:
+    # Times are in UTC: 17:07 on 31 December is 00:07 on 1 January in UTC+7.
+    - cron: "7,22,37,52 17 31 12 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: publish-release
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: v1.0
+    steps:
+      - name: Look at the release
+        id: look
+        run: |
+          draft=$(gh release view "$TAG" --json isDraft --jq .isDraft)
+          gh release view "$TAG" --json name,isDraft,assets --jq '"\(.name), draft: \(.isDraft), files: \([.assets[].name] | join(", "))"'
+          echo "draft=$draft" >> "$GITHUB_OUTPUT"
+      - name: Publish it
+        if: github.event_name == 'schedule' && steps.look.outputs.draft == 'true'
+        run: gh release edit "$TAG" --draft=false --latest

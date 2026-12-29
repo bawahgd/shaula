@@ -1,0 +1,14 @@
+[package]
+name = "training"
+version = "0.1.0"
+edition = "2024"
+
+# Separate from the engine: building the engine never touches this.
+[workspace]
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1

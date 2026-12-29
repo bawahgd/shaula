@@ -1,0 +1,249 @@
+[Event "Ruy Lopez"]
+[Result "*"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 *
+
+[Event "Italian Game"]
+[Result "*"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 *
+
+[Event "Scotch Game"]
+[Result "*"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 *
+
+[Event "Petrov Defence"]
+[Result "*"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 *
+
+[Event "Sicilian Najdorf"]
+[Result "*"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 *
+
+[Event "Sicilian Dragon"]
+[Result "*"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 *
+
+[Event "Sicilian Sveshnikov"]
+[Result "*"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e5 *
+
+[Event "Sicilian Taimanov"]
+[Result "*"]
+
+1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 *
+
+[Event "French Winawer"]
+[Result "*"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Bb4 *
+
+[Event "French Tarrasch"]
+[Result "*"]
+
+1. e4 e6 2. d4 d5 3. Nd2 Nf6 *
+
+[Event "Caro-Kann Advance"]
+[Result "*"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 *
+
+[Event "Caro-Kann Classical"]
+[Result "*"]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 *
+
+[Event "Scandinavian"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 *
+
+[Event "Pirc Defence"]
+[Result "*"]
+
+1. e4 d6 2. d4 Nf6 3. Nc3 g6 *
+
+[Event "Alekhine Defence"]
+[Result "*"]
+
+1. e4 Nf6 2. e5 Nd5 3. d4 d6 *
+
+[Event "Queens Gambit Declined"]
+[Result "*"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 *
+
+[Event "Queens Gambit Accepted"]
+[Result "*"]
+
+1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 *
+
+[Event "Slav Defence"]
+[Result "*"]
+
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 *
+
+[Event "Nimzo-Indian"]
+[Result "*"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 *
+
+[Event "Queens Indian"]
+[Result "*"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 b6 *
+
+[Event "Kings Indian"]
+[Result "*"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 *
+
+[Event "Gruenfeld"]
+[Result "*"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 d5 *
+
+[Event "Modern Benoni"]
+[Result "*"]
+
+1. d4 Nf6 2. c4 c5 3. d5 e6 *
+
+[Event "London System"]
+[Result "*"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 *
+
+[Event "English Opening"]
+[Result "*"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 *
+
+[Event "Four Knights Game"]
+[Result "*"]
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Bb4 *
+
+[Event "Dutch Defence"]
+[Result "*"]
+
+1. d4 f5 2. g3 Nf6 3. Bg2 g6 4. Nf3 Bg7 *
+
+[Event "Vienna Game"]
+[Result "*"]
+
+1. e4 e5 2. Nc3 Nf6 3. g3 d5 4. exd5 Nxd5 *
+
+[Event "Ruy Lopez, Berlin Defence"]
+[Result "*"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 *
+
+[Event "Ruy Lopez, Exchange"]
+[Result "*"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 *
+
+[Event "Philidor Defence"]
+[Result "*"]
+
+1. e4 e5 2. Nf3 d6 3. d4 exd4 4. Nxd4 Nf6 *
+
+[Event "Bishop's Opening"]
+[Result "*"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 c6 4. Nf3 d5 *
+
+[Event "Catalan Opening"]
+[Result "*"]
+
+1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 Be7 *
+
+[Event "Caro-Kann, Two Knights"]
+[Result "*"]
+
+1. e4 c6 2. Nc3 d5 3. Nf3 Bg4 4. h3 Bxf3 *
+
+[Event "Sicilian, Kan"]
+[Result "*"]
+
+1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 a6 *
+
+[Event "Sicilian, Alapin"]
+[Result "*"]
+
+1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. d4 cxd4 *
+
+[Event "Sicilian, Rossolimo"]
+[Result "*"]
+
+1. e4 c5 2. Nf3 Nc6 3. Bb5 g6 4. O-O Bg7 *
+
+[Event "Sicilian, Closed"]
+[Result "*"]
+
+1. e4 c5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 *
+
+[Event "French, Advance"]
+[Result "*"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 *
+
+[Event "French, Exchange"]
+[Result "*"]
+
+1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Nf6 *
+
+[Event "English, Symmetrical"]
+[Result "*"]
+
+1. c4 c5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 *
+
+[Event "Caro-Kann, Panov Attack"]
+[Result "*"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 *
+
+[Event "Scandinavian, Modern"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Nf6 3. d4 Nxd5 4. Nf3 g6 *
+
+[Event "Queen's Gambit, Exchange"]
+[Result "*"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 *
+
+[Event "Queen's Gambit, Tarrasch"]
+[Result "*"]
+
+1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 exd5 *
+
+[Event "Semi-Slav Defence"]
+[Result "*"]
+
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 *
+
+[Event "Bogo-Indian Defence"]
+[Result "*"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+ 4. Bd2 Qe7 *
+
+[Event "Trompowsky Attack"]
+[Result "*"]
+
+1. d4 Nf6 2. Bg5 e6 3. e4 h6 4. Bxf6 Qxf6 *
+
+[Event "English, Four Knights"]
+[Result "*"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 d5 *
+
+[Event "King's Indian Attack"]
+[Result "*"]
+
+1. Nf3 d5 2. g3 Nf6 3. Bg2 c6 4. O-O Bg4 *
